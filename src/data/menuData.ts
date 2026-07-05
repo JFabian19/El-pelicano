@@ -13,769 +13,505 @@ export interface Category {
 
 export const DEFAULT_MENU_DATA: Category[] = [
   {
-    id: "sandwich",
-    nombre: "Sandwich",
+    id: "entradas",
+    nombre: "Entradas",
     items: [
       {
-        nombre: "Pollo",
-        descripcion: "Sandwich clásico de pollo deshilachado.",
-        precio: "S/. 4.00",
+        nombre: "Leche de tigre",
+        descripcion: "Concentrado de nuestro ceviche más crema de la casa con Trozos de pescados y mariscos.",
+        precio: "S/20.00",
         imagen: ""
       },
       {
-        nombre: "Queso",
-        descripcion: "Sandwich con tajadas de queso fresco.",
-        precio: "S/. 3.50",
+        nombre: "Leche pelicano",
+        descripcion: "Nuestro concentrado de leche de tigre acompañado de pota crocante.",
+        precio: "S/24.00",
         imagen: ""
       },
       {
-        nombre: "Jamonada",
-        descripcion: "Sandwich clásico con jamonada.",
-        precio: "S/. 3.50",
+        nombre: "Causa acevichada",
+        descripcion: "Causa tradicional relleno de langostinos acompañado de nuestro clásico ceviche.",
+        precio: "S/33.00",
         imagen: ""
       },
       {
-        nombre: "Hot Dog",
-        descripcion: "Sandwich con hot dog en rodajas.",
-        precio: "S/. 3.50",
+        nombre: "Causa de langostino",
+        descripcion: "Causa tradicional, palta y langostinos se juntan para dar lugar a un plato bandera en salsa Golf.",
+        precio: "S/35.00",
         imagen: ""
       },
       {
-        nombre: "Huevo",
-        descripcion: "Sandwich con huevo frito.",
-        precio: "S/. 3.50",
+        nombre: "Causa con pulpo anticuchero",
+        descripcion: "Causa tradicional, palta, relleno de tartar, acompañado de tentáculos de pulpo a la parrilla bañado en salsa de olivo.",
+        precio: "S/42.00",
         imagen: ""
       },
       {
-        nombre: "Palta",
-        descripcion: "Sandwich fresco con palta en rodajas.",
-        precio: "S/. 4.00",
+        nombre: "Langostinos al panko con salsa de tamarindo",
+        descripcion: "Crocantes langostinos acompañado de una deliciosa salsa de tamarindo.",
+        precio: "S/30.00",
         imagen: ""
       },
       {
-        nombre: "Chorizo",
-        descripcion: "Sandwich contundente con chorizo frito.",
-        precio: "S/. 6.00",
+        nombre: "Choritos a la chalaca 9",
+        descripcion: "9 bocados perfectos para empezar tu día.",
+        precio: "S/24.00",
         imagen: ""
       },
       {
-        nombre: "Cecina",
-        descripcion: "Sandwich con auténtica cecina regional.",
-        precio: "S/. 6.00",
-        imagen: ""
-      },
-      {
-        nombre: "Chicharrón",
-        descripcion: "Sandwich tradicional con chicharrón de cerdo.",
-        precio: "S/. 6.00",
-        imagen: ""
-      },
-      {
-        nombre: "Mixto",
-        descripcion: "Sandwich clásico mixto caliente de jamonada y queso.",
-        precio: "S/. 6.00",
-        imagen: ""
-      },
-      {
-        nombre: "Triple",
-        descripcion: "Sandwich triple tradicional en pan de molde.",
-        precio: "S/. 6.00",
-        imagen: ""
-      },
-      {
-        nombre: "Chorizo Revuelto",
-        descripcion: "Sandwich de chorizo frito revuelto con huevo.",
-        precio: "S/. 7.00",
+        nombre: "Choritos a la chalaca 12",
+        descripcion: "12 bocados perfectos para empezar tu día.",
+        precio: "S/30.00",
         imagen: ""
       }
     ]
   },
   {
-    id: "hamburguesas",
-    nombre: "Hamburguesas",
+    id: "ceviches",
+    nombre: "Ceviches",
     items: [
       {
-        nombre: "Simple",
-        descripcion: "Hamburguesa clásica de carne con pan, lechuga y tomate.",
-        precio: "S/. 4.00",
+        nombre: "Ceviche de pescado",
+        descripcion: "Nuestra pesca del día con naranja agria y arnaucho acompañado de yuca, camote glaseado y choclo.",
+        precio: "S/38.00",
         imagen: ""
       },
       {
-        nombre: "Royal",
-        descripcion: "Hamburguesa con huevo frito.",
-        precio: "S/. 6.00",
+        nombre: "Ceviche mixto",
+        descripcion: "Nuestra pesca del día y una variedad de mariscos de nuestro puerto.",
+        precio: "S/42.00",
         imagen: ""
       },
       {
-        nombre: "Cheese",
-        descripcion: "Hamburguesa con deliciosa capa de queso derretido.",
-        precio: "S/. 6.00",
+        nombre: "Ceviche de marisco",
+        descripcion: "Pulpo, mauto, barquillo, chanque, langostinos se juntan para una explosión de sabor en la boca.",
+        precio: "S/42.00",
         imagen: ""
       },
       {
-        nombre: "Cheese Royal",
-        descripcion: "Hamburguesa con queso derretido y huevo frito.",
-        precio: "S/. 7.00",
+        nombre: "Ceviche de pulpo",
+        descripcion: "Naranja agria, cebolla roja, culantro, arnaucho, servido con camote, Yuca y choclo.",
+        precio: "S/46.00",
+        imagen: ""
+      },
+      {
+        nombre: "Ceviche de chanque",
+        descripcion: "Molusco bandera de nuestra zona, naranja agria y arnaucho dan lugar a un plato espectacular.",
+        precio: "S/48.00",
+        imagen: ""
+      },
+      {
+        nombre: "Tiradito tradicional",
+        descripcion: "Láminas de pescado bañado en salsa de ají amarillo, acompañado de camote glaseado y choclo.",
+        precio: "S/36.00",
+        imagen: ""
+      },
+      {
+        nombre: "Tiradito nikei",
+        descripcion: "Láminas de pescado bañado en salsa oriental (salsa de soya, ostión, ajonjolí y jengibre).",
+        precio: "S/38.00",
+        imagen: ""
+      },
+      {
+        nombre: "Pulpo al olivo",
+        descripcion: "Láminas de pulpo bañada en una untuosa crema de olivo.",
+        precio: "S/42.00",
         imagen: ""
       }
     ]
   },
   {
-    id: "jugos",
-    nombre: "Jugos",
+    id: "chicharron",
+    nombre: "Chicharrón",
     items: [
       {
-        nombre: "Surtido",
-        descripcion: "Jugo surtido clásico de la casa.",
-        precio: "S/. 6.00",
+        nombre: "Chicharrón de pescado",
+        descripcion: "Crujientes Trozos de pescado, acompañado con trozos fritos y zarza criolla.",
+        precio: "S/38.00",
         imagen: ""
       },
       {
-        nombre: "Papaya",
-        descripcion: "Jugo natural de papaya fresca.",
-        precio: "S/. 6.00",
+        nombre: "Chicharrón mixto",
+        descripcion: "Crujientes mixturas de pescado y mariscos, acompañado con yucas fritas y zarza criolla.",
+        precio: "S/42.00",
         imagen: ""
       },
       {
-        nombre: "Piña",
-        descripcion: "Jugo natural y refrescante de piña.",
-        precio: "S/. 6.00",
+        nombre: "Chicharrón de mariscos",
+        descripcion: "Mezcla de mariscos crocantes, o acompaña con zarza criolla.",
+        precio: "S/42.00",
         imagen: ""
       },
       {
-        nombre: "Maracuyá",
-        descripcion: "Jugo natural de maracuyá.",
-        precio: "S/. 6.00",
+        nombre: "Chicharrón de calamar",
+        descripcion: "Crujientes aros de calamar acompañados con yucas fritas y zarza criolla.",
+        precio: "S/46.00",
         imagen: ""
       },
       {
-        nombre: "Naranja",
-        descripcion: "Jugo natural de naranja recién exprimida.",
-        precio: "S/. 6.00",
+        nombre: "Chicharrón de pulpo",
+        descripcion: "Crocantes láminas de pulpo, con yuca frita zarza criolla y yuyo frito.",
+        precio: "S/45.00",
         imagen: ""
       },
       {
-        nombre: "Fresa",
-        descripcion: "Jugo natural de fresas frescas.",
-        precio: "S/. 6.00",
+        nombre: "Chicharrón de pota",
+        descripcion: "Tiras de pota crocante, salsa criolla y yucas fritas.",
+        precio: "S/28.00",
         imagen: ""
       },
       {
-        nombre: "Taperibá",
-        descripcion: "Jugo exótico regional de taperibá.",
-        precio: "S/. 6.00",
+        nombre: "Jalea mixta",
+        descripcion: "Crujiente combinación de mariscos y pescados frescos, fritos al punto y servidos con yuca dorada, zarza criolla, chifles y un gran filete frito.",
+        precio: "S/42.00",
         imagen: ""
       },
       {
-        nombre: "Camu Camu",
-        descripcion: "Jugo regional rico en vitamina C a base de camu camu.",
-        precio: "S/. 9.00",
+        nombre: "Jalea norteña",
+        descripcion: "Crujiente combinación de mariscos y pescados frescos, fritos al punto y servidos con yuca dorada, zarza criolla, chifles y un gran filete frito.",
+        precio: "S/45.00",
         imagen: ""
       },
       {
-        nombre: "Uva",
-        descripcion: "Jugo natural dulce de uva.",
-        precio: "S/. 7.00",
-        imagen: ""
-      },
-      {
-        nombre: "Guanábana",
-        descripcion: "Jugo cremoso y natural de guanábana.",
-        precio: "S/. 7.00",
-        imagen: ""
-      },
-      {
-        nombre: "Melón",
-        descripcion: "Jugo natural y refrescante de melón.",
-        precio: "S/. 7.00",
-        imagen: ""
-      },
-      {
-        nombre: "Cocona",
-        descripcion: "Jugo regional cítrico y refrescante de cocona.",
-        precio: "S/. 7.00",
-        imagen: ""
-      },
-      {
-        nombre: "Mango",
-        descripcion: "Jugo natural de pulpa de mango.",
-        precio: "S/. 7.00",
-        imagen: ""
-      },
-      {
-        nombre: "Aguaje",
-        descripcion: "Jugo exótico amazónico de aguaje.",
-        precio: "S/. 7.00",
-        imagen: ""
-      },
-      {
-        nombre: "Arándano",
-        descripcion: "Jugo natural antioxidante de arándanos.",
-        precio: "S/. 7.00",
+        nombre: "Pulpo a la parrilla",
+        descripcion: "Tiernos tentáculos de pulpo, suavemente cocidos y dorados al Grill. Acompañado de papas doradas y ají carretillero, con un toque de chimichurri parrillero.",
+        precio: "S/48.00",
         imagen: ""
       }
     ]
   },
   {
-    id: "milkshakes-batidos",
-    nombre: "Milkshakes - Batidos",
+    id: "combinados",
+    nombre: "Combinados",
     items: [
       {
-        nombre: "Fresa con Leche",
-        descripcion: "Batido cremoso de fresa y leche.",
-        precio: "S/. 11.00",
+        nombre: "Ronda marina",
+        descripcion: "Selección especial de los mejores Sabores del mar en un solo plato. Incluye ceviche mixto, chicharrón mixto, tiradito en salsa de ají amarillo, arroz con mariscos y causa langostinos.",
+        precio: "S/58.00",
         imagen: ""
       },
       {
-        nombre: "Lúcuma con Leche",
-        descripcion: "Batido espeso y dulce de lúcuma con leche.",
-        precio: "S/. 11.00",
+        nombre: "Trío marino",
+        descripcion: "Delicioso encuentro de sabores del mar, ceviche fresco de pescado, chicharrón crocante y un cremoso arroz con Mariscos al Wok.",
+        precio: "S/48.00",
         imagen: ""
       },
       {
-        nombre: "Arándano con Leche",
-        descripcion: "Batido cremoso de arándanos con leche.",
-        precio: "S/. 11.00",
+        nombre: "Combinado de pescado",
+        descripcion: "Crujientes Trozos de pescado, acompañado de un ceviche de pescado clásico.",
+        precio: "S/40.00",
         imagen: ""
       },
       {
-        nombre: "Plátano con Leche",
-        descripcion: "Batido clásico y nutritivo de plátano con leche.",
-        precio: "S/. 9.00",
+        nombre: "Combinado mixto",
+        descripcion: "Irresistible combinación de chicharrón de pescado y mariscos, acompañados de ceviche mixto. Crocantes y frescura en un solo plato.",
+        precio: "S/42.00",
         imagen: ""
       },
       {
-        nombre: "Piña con Leche",
-        descripcion: "Batido refrescante de piña con leche.",
-        precio: "S/. 9.00",
+        nombre: "Arroz c/mariscos + ceviche",
+        descripcion: "Un clásico festín Marino: arroz con mariscos salteados al wok, acompañado de un ceviche fresco de pescado.",
+        precio: "S/45.00",
         imagen: ""
       },
       {
-        nombre: "Uva con Leche",
-        descripcion: "Batido especial de uva dulce con leche.",
-        precio: "S/. 9.00",
+        nombre: "Arroz c/mariscos + chicharrón",
+        descripcion: "Un delicioso arroz y Mariscos al Wok, acompañado de chicharrón de pescado crujiente por fuera y suave por dentro.",
+        precio: "S/45.00",
         imagen: ""
       },
       {
-        nombre: "Guanábana con Leche",
-        descripcion: "Batido muy cremoso de pulpa de guanábana y leche.",
-        precio: "S/. 9.00",
+        nombre: "Chaufa de pescado + ceviche de pescado",
+        descripcion: "Sabor que conquista: chaufa de pescado el Wok con toque Oriental, acompañado de un ceviche clásico de pescado.",
+        precio: "S/44.00",
         imagen: ""
       },
       {
-        nombre: "Mango con Leche",
-        descripcion: "Batido dulce y tropical de mango con leche.",
-        precio: "S/. 9.00",
+        nombre: "Chaufa de marisco + ceviche mixto",
+        descripcion: "Un festín Marino: chaufa de mariscos al wok, acompañado de un ceviche mixto fresco.",
+        precio: "S/45.00",
         imagen: ""
       }
     ]
   },
   {
-    id: "antojitos",
-    nombre: "Antojitos",
+    id: "arroces",
+    nombre: "Arroces",
     items: [
       {
-        nombre: "Tamales, Humitas, Cutacho",
-        descripcion: "Porción de opciones tradicionales a elección.",
-        precio: "S/. 3.00",
+        nombre: "Arroz con mariscos",
+        descripcion: "Clásico plato Marino preparado al wok, mezclado con mariscos frescos. Aroma y sabor a mar en cada bocado.",
+        precio: "S/38.00",
         imagen: ""
       },
       {
-        nombre: "Empanadas",
-        descripcion: "Empanadas horneadas rellenas.",
-        precio: "S/. 4.00",
+        nombre: "Arroz con langostinos",
+        descripcion: "Exquisito arroz salteado al Wok, preparado con jugosos langostinos. Cremoso plato Marino lleno de sabor y tradición.",
+        precio: "S/39.00",
         imagen: ""
       },
       {
-        nombre: "Papa Rellena",
-        descripcion: "Clásica papa rellena doradita.",
-        precio: "S/. 3.00",
+        nombre: "Chaufa de pescado",
+        descripcion: "Clásico chaufa peruano con Trozos de pescado fresco, salteado al Wok con arroz, verduras y el inconfundible toque oriental.",
+        precio: "S/36.00",
         imagen: ""
       },
       {
-        nombre: "Papa a la Huancaína",
-        descripcion: "Papas bañadas en tradicional salsa de ají amarillo y queso.",
-        precio: "S/. 6.00",
+        nombre: "Chaufa de mariscos",
+        descripcion: "Arroz salteado al Wok con mariscos frescos y el inconfundible toque oriental.",
+        precio: "S/38.00",
         imagen: ""
       },
       {
-        nombre: "Causa Rellena",
-        descripcion: "Causa de papa amarilla rellena, suave y fresca.",
-        precio: "S/. 7.00",
+        nombre: "Chaufa de langostinos",
+        descripcion: "Delicioso arroz salteado al Wok con jugoso langostinos y el toque Oriental que realza su sabor.",
+        precio: "S/38.00",
         imagen: ""
       },
       {
-        nombre: "Ocopa",
-        descripcion: "Papas bañadas en salsa tradicional de huacatay y maní.",
-        precio: "S/. 6.00",
+        nombre: "Arroz norteño",
+        descripcion: "Sabroso arroz al estilo norteño, preparado con culantro fresco y aromático, acompañado de una selección de mariscos salteados que realzan su sabor.",
+        precio: "S/38.00",
         imagen: ""
       },
       {
-        nombre: "Juanes",
-        descripcion: "Platillo insignia de la selva a base de arroz y gallina envuelto en hoja de bijao.",
-        precio: "S/. 3.00",
-        imagen: ""
-      },
-      {
-        nombre: "Pizza",
-        descripcion: "Porción de pizza.",
-        precio: "S/. 6.00",
-        imagen: ""
-      },
-      {
-        nombre: "Maduro con Huevo",
-        descripcion: "Plátano maduro frito acompañado de huevo.",
-        precio: "S/. 5.00",
+        nombre: "Picante mariscos",
+        descripcion: "Cremosa salsa de mariscos frescos, aromatizada con aji arnaucho y rocoto, acompañado de rodajas de papa sancochada y arroz blanco.",
+        precio: "S/42.00",
         imagen: ""
       }
     ]
   },
   {
-    id: "bebidas-calientes",
-    nombre: "Bebidas Calientes",
+    id: "sudados",
+    nombre: "Sudados",
     items: [
       {
-        nombre: "Café",
-        descripcion: "Taza de café pasado caliente.",
-        precio: "S/. 3.00",
+        nombre: "Sudado de filete",
+        descripcion: "Filete de pescado fresco cocinado al vapor en su jugo con cebolla y tomate y hierbas aromáticas. Un plato ligero y sabroso que resalta lo mejor de la cocina marina.",
+        precio: "S/42.00",
         imagen: ""
       },
       {
-        nombre: "Leche",
-        descripcion: "Taza de leche caliente.",
-        precio: "S/. 3.50",
+        nombre: "Sudado de pescado entero",
+        descripcion: "Pesca fresca del dia preparado al vapor con su jugo, con tomates, cebolla y hierbas aromáticas que realzan su sabor acompañado de yuca y/o arroz.",
+        precio: "Según tamaño",
         imagen: ""
       },
       {
-        nombre: "Café con Leche",
-        descripcion: "Café pasado con leche caliente.",
-        precio: "S/. 4.00",
+        nombre: "Parihuela de filete",
+        descripcion: "Reconfortante caldo Marino preparado con fino filetes de pescado y mariscos del puerto huachano, aromatizado con hierbas. Un plato sustancioso ideal para revitalizar cuerpo y espíritu.",
+        precio: "S/45.00",
         imagen: ""
       },
       {
-        nombre: "Milo con Leche",
-        descripcion: "Bebida achocolatada caliente con leche.",
-        precio: "S/. 4.00",
+        nombre: "Parihuela de pescado entero",
+        descripcion: "Reconfortante caldo marino preparado con pesca fresca del día, cocido lentamente en una sabrosa base de la casa, hierbas y especias realzan este majestuoso plato Marino.",
+        precio: "Según tamaño",
         imagen: ""
       },
       {
-        nombre: "Avena con Quinua",
-        descripcion: "Bebida andina caliente y muy nutritiva.",
-        precio: "S/. 3.00",
+        nombre: "Chupe de pescado",
+        descripcion: "Reconfortante sopa criolla preparada con pescado fresco, papa, huevo, verduras y un toque de leche, sazonado con hierbas, un plato casero y lleno de tradición.",
+        precio: "S/42.00",
         imagen: ""
       },
       {
-        nombre: "Infusiones",
-        descripcion: "Té, anís o manzanilla caliente.",
-        precio: "S/. 3.00",
+        nombre: "Chupe de marisco",
+        descripcion: "Reconfortante y sabroso caldo Marino preparado con una variedad de mariscos frescos, papa amarilla, huevo y un toque de leche, coronado con hierbas aromáticas.",
+        precio: "S/45.00",
+        imagen: ""
+      },
+      {
+        nombre: "Chupe de langostinos",
+        descripcion: "Un reconfortante caldo Marino preparado con jugosos langostinos, papas amarillas, huevo, leche y un toque de hierbas frescas.",
+        precio: "S/45.00",
         imagen: ""
       }
     ]
   },
   {
-    id: "caldos",
-    nombre: "Caldos",
+    id: "filetes",
+    nombre: "Filetes",
     items: [
       {
-        nombre: "Gallina",
-        descripcion: "Sustancioso caldo de gallina regional con fideos y huevo.",
-        precio: "S/. 16.00",
+        nombre: "Filete a la plancha",
+        descripcion: "Delicado filete de pescado cocinado a la plancha con un toque de mantequilla y finas hierbas, acompañado de arroz y yuca sancochada con zarza criolla.",
+        precio: "S/38.00",
         imagen: ""
       },
       {
-        nombre: "Pata",
-        descripcion: "Caldo concentrado tradicional de pata.",
-        precio: "S/. 16.00",
+        nombre: "Filete frito",
+        descripcion: "Delicado filete de pescado fresco, sazonado y frito al punto dorado y crocante, acompañado de arroz, yucas fritas y zarza criolla.",
+        precio: "S/37.00",
         imagen: ""
       },
       {
-        nombre: "Inchicapi de Gallina",
-        descripcion: "Sopa amazónica espesa a base de maní y gallina regional.",
-        precio: "S/. 16.00",
+        nombre: "Filete en salsa de marisco",
+        descripcion: "Jugoso filete de pescado bañado en una cremosa salsa de mariscos frescos, acompañado de yuca sancochada y arroz. Un plato elegante y lleno de sabor Marino.",
+        precio: "S/45.00",
+        imagen: ""
+      },
+      {
+        nombre: "Filete en salsa de langostino",
+        descripcion: "Suave filete de pescado bañado en una deliciosa salsa cremosa de langostinos, acompañado de guarniciones que realzan su sabor.",
+        precio: "S/46.00",
+        imagen: ""
+      },
+      {
+        nombre: "Filete a lo macho",
+        descripcion: "Filete de pescado frito bañado en una sabrosa salsa de mariscos al arnaucho con el toque criollo que resalta los Sabores del mar.",
+        precio: "S/48.00",
+        imagen: ""
+      },
+      {
+        nombre: "Filete en salsa oriental",
+        descripcion: "Jugoso filete de pescado bañado en una sabrosa salsa Oriental salteado con verduras frescas y aromas orientales.",
+        precio: "S/46.00",
         imagen: ""
       }
     ]
   },
   {
-    id: "jugos-super-especiales",
-    nombre: "Jugos Super Especiales (3 Frutas Diferentes)",
+    id: "tacu-tacu",
+    nombre: "Tacu Tacu",
     items: [
       {
-        nombre: "Plenitud Total",
-        descripcion: "Combinación de Papaya, Uva y Naranja.",
-        precio: "S/. 9.00",
+        nombre: "Tacu tacu c/filete frito a la plancha",
+        descripcion: "Tradicional tacu tacu de frijoles y arroz, dorado al punto acompañado de un jugoso filete a la plancha o frito con zarza criolla.",
+        precio: "S/40.00",
         imagen: ""
       },
       {
-        nombre: "Manzanito Coqueto",
-        descripcion: "Combinación de Plátano Manzano, Maracuyá y Piña.",
-        precio: "S/. 9.00",
+        nombre: "Tacu tacu c/lomo",
+        descripcion: "Clásico tacu tacu de frijoles y arroz, dorado al punto perfecto, acompañado de jugosos Trozos de lomo salteados al Wok con cebolla, tomate y un toque de salsa oriental.",
+        precio: "S/42.00",
         imagen: ""
       },
       {
-        nombre: "Brillo Solar",
-        descripcion: "Combinación tropical de Mango, Papaya y Naranja.",
-        precio: "S/. 9.00",
+        nombre: "Tacu tacu c/churrasco",
+        descripcion: "Tradicional tacu tacu de arroz y frijoles dorado al punto acompañado de un jugoso churrasco al grill.",
+        precio: "S/42.00",
         imagen: ""
       },
       {
-        nombre: "Carmín Tentador",
-        descripcion: "Combinación de Fresa, Maracuyá y Papaya.",
-        precio: "S/. 9.00",
+        nombre: "Tacu tacu c/ceviche de pato",
+        descripcion: "Tradicional tacu tacu criollo dorado por fuera y suave por dentro acompañado de un ceviche de pato marinado en insumos de nuestra campiña huachana.",
+        precio: "S/45.00",
         imagen: ""
       },
       {
-        nombre: "Corazón Sano",
-        descripcion: "Combinación refrescante de Guanábana, Melón y Limón.",
-        precio: "S/. 9.00",
+        nombre: "Tacu tacu c/seco de ternera",
+        descripcion: "Tradicional clásico tacu tacu de arroz frijoles dorado al punto perfecto acompañado de un jugoso Seco de ternera cocinado a fuego lento.",
+        precio: "S/45.00",
         imagen: ""
       },
       {
-        nombre: "Copito de Nieve",
-        descripcion: "Combinación de Guanábana, Melón y Piña.",
-        precio: "S/. 9.00",
+        nombre: "Tacu tacu en salsa de marisco",
+        descripcion: "Tradicional tacu tacu de arroz y frijoles, dorado al punto perfecto, acompañado de una exquisita salsa de mariscos frescos.",
+        precio: "S/46.00",
         imagen: ""
       },
       {
-        nombre: "Palmera Tropical",
-        descripcion: "Combinación de Melón, Uva y Piña.",
-        precio: "S/. 9.00",
-        imagen: ""
-      },
-      {
-        nombre: "Jugo Tentación",
-        descripcion: "Exótica combinación de Mango, Piña y Taperibá.",
-        precio: "S/. 9.00",
+        nombre: "Tacu tacu en salsa de langostinos",
+        descripcion: "Clásico tacu tacu de arroz y frijoles dorado al punto perfecto, acompañado de una jugosa y cremosa salsa de langostinos.",
+        precio: "S/46.00",
         imagen: ""
       }
     ]
   },
   {
-    id: "extractos",
-    nombre: "Extractos",
+    id: "criollos",
+    nombre: "Criollos",
     items: [
       {
-        nombre: "Verde",
-        descripcion: "Extracto verde detox purificante.",
-        precio: "S/. 6.00",
+        nombre: "Ronda criolla (de lunes a viernes)",
+        descripcion: "Un festín de la gastronomía peruana en un solo plato guiso de pato pato a la naranja arroz verde con huancaina seco con Frijol y causa.",
+        precio: "S/60.00",
         imagen: ""
       },
       {
-        nombre: "Zanahoria",
-        descripcion: "Extracto puro de zanahoria fresca.",
-        precio: "S/. 6.00",
+        nombre: "Chicharrón de pato",
+        descripcion: "Plato bandera de la casa. Tiernos trozos de pato marinados en salsa de ajies campesinos y naranja agria, llevados a fritura profunda, acompañado de yuca fritas salsa de ají amarillo y arnaucho.",
+        precio: "S/48.00",
         imagen: ""
       },
       {
-        nombre: "Beterraga",
-        descripcion: "Extracto energizante de beterraga.",
-        precio: "S/. 6.00",
+        nombre: "Ceviche de pato",
+        descripcion: "Exquisito plato huachano preparado con pato (Corral) macerado en naranja agria y aji arnaucho acompañado de yucas sancochadas y arroz.",
+        precio: "S/39.00",
         imagen: ""
       },
       {
-        nombre: "Mixto",
-        descripcion: "Combinación de vegetales a elección.",
-        precio: "S/. 6.00",
+        nombre: "Arroz con Pato",
+        descripcion: "Tradicional arroz norteño preparado con culantro criollo de la zona, ajies y especias que le dan su sabor intenso, coronado con una zarza criolla. Un emblemático de la gastronomía huachana.",
+        precio: "S/38.00",
         imagen: ""
       },
       {
-        nombre: "Ensalada de Frutas",
-        descripcion: "Plato completo de frutas frescas de estación picadas.",
-        precio: "S/. 9.00",
-        imagen: ""
-      }
-    ]
-  },
-  {
-    id: "platos",
-    nombre: "Platos",
-    items: [
-      {
-        nombre: "Chaufa Simple",
-        descripcion: "Arroz chaufa base salteado al wok.",
-        precio: "S/. 5.00",
+        nombre: "Pato a la naranja",
+        descripcion: "Exquisito pato guisado lentamente en una deliciosa salsa de naranja dulce. Servido con arroz y Yuca de guarnición.",
+        precio: "S/37.00",
         imagen: ""
       },
       {
-        nombre: "Chaufa con Huevo",
-        descripcion: "Arroz chaufa clásico con trozos de tortilla de huevo.",
-        precio: "S/. 6.00",
+        nombre: "Combinado de pato",
+        descripcion: "Sabrosa combinación de arroz verde Norteño con jugoso y tierno ceviche de pato, acompañado de yuca sancochadas. Sabor y tradición en un solo plato.",
+        precio: "S/42.00",
         imagen: ""
       },
       {
-        nombre: "Chaufa con Pollo",
-        descripcion: "Arroz chaufa con trozos de pollo salteados al wok.",
-        precio: "S/. 9.00",
+        nombre: "Seco de ternera c/frejoles",
+        descripcion: "Tradicional guiso Norteño de ternera cocinado lentamente con chicha de jora, culantro y zapallo loche, logrando una textura suave y un sabor intenso. Acompañado de frijoles cremosos, yuca y arroz blanco.",
+        precio: "S/40.00",
         imagen: ""
       },
       {
-        nombre: "Chaufa con Cecina",
-        descripcion: "Arroz chaufa regional con sabrosa cecina amazónica.",
-        precio: "S/. 9.00",
+        nombre: "Cuy frito",
+        descripcion: "Tradicional cuy dorado y crocante sazonada con hierbas y especias típicas andinas. Acompañada de papas doradas, arroz y zarza criolla.",
+        precio: "S/38.00",
         imagen: ""
       },
       {
-        nombre: "Chaufa con Chorizo",
-        descripcion: "Arroz chaufa con chorizo frito.",
-        precio: "S/. 9.00",
+        nombre: "Picante de cuy",
+        descripcion: "Tradicional plato andino preparado con tierno cuy dorado bañado en una sabrosa salsa a base de ajies peruanos y mani tostado. Acompañado de papas doradas y arroz blanco.",
+        precio: "S/40.00",
         imagen: ""
       },
       {
-        nombre: "Chaufa Regional Mixto",
-        descripcion: "Arroz chaufa contundente con mezcla de carnes regionales.",
-        precio: "S/. 13.00",
+        nombre: "Costillar dorado",
+        descripcion: "Suave y jugoso costillar de ternera, sazonado con especias al estilo de la casa y dorado lentamente hasta alcanzar una textura tierna. Acompañado de yucas doradas arroz y zarza de hierbabuena.",
+        precio: "S/38.00",
         imagen: ""
       },
       {
-        nombre: "Arroz a la Cubana",
-        descripcion: "Arroz blanco servido con huevo montado y plátano frito.",
-        precio: "S/. 6.00",
+        nombre: "Tallarines a la huancaína con lomo saltado",
+        descripcion: "Tallarines a la huancaína con lomo saltado.",
+        precio: "S/40.00",
         imagen: ""
       },
       {
-        nombre: "Chicharrón",
-        descripcion: "Plato contundente de chicharrón de cerdo.",
-        precio: "S/. 9.00",
+        nombre: "Tallarines verdes con churrasco",
+        descripcion: "Tallarines verdes con churrasco.",
+        precio: "S/42.00",
         imagen: ""
       },
       {
-        nombre: "Tilapia Frita",
-        descripcion: "Pescado tilapia entera frita crocante.",
-        precio: "S/. 9.00",
+        nombre: "Tallarines verdes con filete de pechuga a la plancha",
+        descripcion: "Tallarines verdes con filete de pechuga a la plancha.",
+        precio: "S/40.00",
         imagen: ""
       },
       {
-        nombre: "Pechuga de Pollo",
-        descripcion: "Filete de pechuga de pollo cocida a la plancha.",
-        precio: "S/. 9.00",
+        nombre: "Tallarines verdes con filete de pescado",
+        descripcion: "Tallarines verdes con filete de pescado.",
+        precio: "S/42.00",
         imagen: ""
       },
       {
-        nombre: "Milanesa",
-        descripcion: "Filete de carne o pollo empanizado y frito.",
-        precio: "S/. 9.00",
-        imagen: ""
-      },
-      {
-        nombre: "Lomo Saltado",
-        descripcion: "Trozos de carne salteados con cebolla, tomate y papas fritas.",
-        precio: "S/. 11.00",
-        imagen: ""
-      },
-      {
-        nombre: "Tortilla de Verduras",
-        descripcion: "Plato ligero de huevos batidos y verduras frescas.",
-        precio: "S/. 9.00",
-        imagen: ""
-      },
-      {
-        nombre: "Saltado de Pollo",
-        descripcion: "Trozos de pollo salteados al estilo criollo con papas fritas.",
-        precio: "S/. 9.00",
-        imagen: ""
-      }
-    ]
-  },
-  {
-    id: "menu-11-00",
-    nombre: "Menú (S/ 11.00)",
-    items: [
-      {
-        nombre: "Chicharrón",
-        descripcion: "Opción de Menú.",
-        precio: "S/. 11.00",
-        imagen: ""
-      },
-      {
-        nombre: "Chuleta",
-        descripcion: "Opción de Menú.",
-        precio: "S/. 11.00",
-        imagen: ""
-      },
-      {
-        nombre: "Milanesa",
-        descripcion: "Opción de Menú.",
-        precio: "S/. 11.00",
-        imagen: ""
-      },
-      {
-        nombre: "Filete de Pechuga",
-        descripcion: "Opción de Menú.",
-        precio: "S/. 11.00",
-        imagen: ""
-      },
-      {
-        nombre: "Chaufa Regional",
-        descripcion: "Opción de Menú.",
-        precio: "S/. 11.00",
-        imagen: ""
-      },
-      {
-        nombre: "Cecina - Chorizo",
-        descripcion: "Opción de Menú.",
-        precio: "S/. 11.00",
-        imagen: ""
-      },
-      {
-        nombre: "Tilapia Frita",
-        descripcion: "Opción de Menú.",
-        precio: "S/. 11.00",
-        imagen: ""
-      },
-      {
-        nombre: "Jurel Frito",
-        descripcion: "Opción de Menú.",
-        precio: "S/. 11.00",
-        imagen: ""
-      },
-      {
-        nombre: "Tortilla de Verduras",
-        descripcion: "Opción de Menú.",
-        precio: "S/. 11.00",
-        imagen: ""
-      },
-      {
-        nombre: "Arroz a la Cubana",
-        descripcion: "Opción de Menú.",
-        precio: "S/. 11.00",
-        imagen: ""
-      },
-      {
-        nombre: "Saltadito de Pollo",
-        descripcion: "Opción de Menú.",
-        precio: "S/. 11.00",
-        imagen: ""
-      },
-      {
-        nombre: "Lomo Saltado",
-        descripcion: "Opción de Menú.",
-        precio: "S/. 11.00",
-        imagen: ""
-      }
-    ]
-  },
-  {
-    id: "jugos-especiales",
-    nombre: "Jugos Especiales",
-    items: [
-      {
-        nombre: "Surtido Huevo",
-        descripcion: "Jugo surtido licuado con huevo.",
-        precio: "S/. 7.00",
-        imagen: ""
-      },
-      {
-        nombre: "Surtido Leche",
-        descripcion: "Jugo surtido licuado con leche.",
-        precio: "S/. 7.00",
-        imagen: ""
-      },
-      {
-        nombre: "Surtido / Huevo / Leche",
-        descripcion: "Jugo surtido súper nutritivo con huevo y leche.",
-        precio: "S/. 8.00",
-        imagen: ""
-      },
-      {
-        nombre: "Naranja / Huevo",
-        descripcion: "Jugo de naranja licuado con huevo.",
-        precio: "S/. 7.00",
-        imagen: ""
-      },
-      {
-        nombre: "Naranja / Huevo / Malta",
-        descripcion: "Combinación energizante de naranja, huevo y malta.",
-        precio: "S/. 9.00",
-        imagen: ""
-      },
-      {
-        nombre: "Papaya / Leche",
-        descripcion: "Jugo de papaya batido con leche.",
-        precio: "S/. 8.00",
-        imagen: ""
-      },
-      {
-        nombre: "Papaya / Piña",
-        descripcion: "Jugo refrescante de papaya y piña.",
-        precio: "S/. 8.00",
-        imagen: ""
-      },
-      {
-        nombre: "Papaya / Melón",
-        descripcion: "Jugo natural combinado de papaya y melón.",
-        precio: "S/. 8.00",
-        imagen: ""
-      },
-      {
-        nombre: "Papaya / Piña / Naranja",
-        descripcion: "Trío frutal refrescante a base de papaya, piña y naranja.",
-        precio: "S/. 8.00",
-        imagen: ""
-      },
-      {
-        nombre: "Papaya / Naranja",
-        descripcion: "Jugo clásico combinado de papaya y naranja.",
-        precio: "S/. 8.00",
-        imagen: ""
-      },
-      {
-        nombre: "Naranja / Piña",
-        descripcion: "Mix cítrico refrescante de naranja y piña.",
-        precio: "S/. 8.00",
-        imagen: ""
-      },
-      {
-        nombre: "Super Power",
-        descripcion: "Jugo especial energizante de la casa.",
-        precio: "S/. 11.00",
-        imagen: ""
-      },
-      {
-        nombre: "Maltina",
-        descripcion: "Bebida energética tradicional a base de malta.",
-        precio: "S/. 11.00",
-        imagen: ""
-      }
-    ]
-  },
-  {
-    id: "ponches",
-    nombre: "Ponches",
-    items: [
-      {
-        nombre: "Solo",
-        descripcion: "Ponche tradicional caliente.",
-        precio: "S/. 4.00",
-        imagen: ""
-      },
-      {
-        nombre: "Con Café",
-        descripcion: "Ponche tradicional batido con esencia de café.",
-        precio: "S/. 5.00",
-        imagen: ""
-      },
-      {
-        nombre: "Con Malta",
-        descripcion: "Ponche tradicional batido con bebida de malta.",
-        precio: "S/. 6.00",
-        imagen: ""
-      },
-      {
-        nombre: "Con Naranja",
-        descripcion: "Ponche con toques cítricos de naranja.",
-        precio: "S/. 6.00",
-        imagen: ""
-      }
-    ]
-  },
-  {
-    id: "refrescos",
-    nombre: "Refrescos",
-    items: [
-      {
-        nombre: "Chicha Morada o Cebada",
-        descripcion: "Jarra de refresco tradicional frío.",
-        precio: "S/. 4.00",
+        nombre: "Tallarines en salsa de langostinos ahumados",
+        descripcion: "Tallarines en salsa de langostinos ahumados.",
+        precio: "S/44.00",
         imagen: ""
       }
     ]
