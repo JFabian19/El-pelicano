@@ -48,6 +48,8 @@ export default function App() {
   const [showSummary, setShowSummary] = useState(false);
   const [activeCategory, setActiveCategory] = useState<string | null>(null);
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
+  const [paymentMethod, setPaymentMethod] = useState<'efectivo' | 'yape' | 'tarjeta' | null>(null);
+  const [copied, setCopied] = useState(false);
 
   // States for Birthday Form
   const [showBirthdayForm, setShowBirthdayForm] = useState(false);
@@ -164,13 +166,47 @@ export default function App() {
     }, 0);
   };
 
+  const copyToClipboard = () => {
+    if (navigator.clipboard) {
+      navigator.clipboard.writeText("992446007").then(() => {
+        setCopied(true);
+        setTimeout(() => setCopied(false), 2000);
+      });
+    } else {
+      const textArea = document.createElement("textarea");
+      textArea.value = "992446007";
+      document.body.appendChild(textArea);
+      textArea.select();
+      try {
+        document.execCommand('copy');
+        setCopied(true);
+        setTimeout(() => setCopied(false), 2000);
+      } catch (err) {
+        console.error('Fallback: Oops, unable to copy', err);
+      }
+      document.body.removeChild(textArea);
+    }
+  };
+
   const sendToWhatsApp = () => {
+    if (!paymentMethod) {
+      alert("Por favor, selecciona un método de pago.");
+      return;
+    }
     const total = calculateTotal();
     let message = `*Hola ${RESTAURANTE_NAME}, deseo realizar un pedido:*\n\n`;
     cart.forEach(item => {
       message += `• ${item.cantidad} x ${item.nombre} (${item.precio})\n`;
     });
-    message += `\n*TOTAL: S/.${total.toFixed(2)}*`;
+    message += `\n*TOTAL: S/.${total.toFixed(2)}*\n\n`;
+    
+    const paymentLabels = {
+      efectivo: "💵 Efectivo",
+      yape: "📱 Yape",
+      tarjeta: "💳 Tarjeta"
+    };
+    message += `*Método de Pago:* ${paymentLabels[paymentMethod]}`;
+    
     const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
     window.open(url, '_blank');
   };
@@ -505,12 +541,80 @@ export default function App() {
                   </div>
                 ))}
               </div>
-              <div className="border-t border-dashed border-gray-200 pt-6 mb-8">
+              <div className="border-t border-dashed border-gray-200 pt-6 mb-6">
                 <div className="flex justify-between items-center">
                   <h3 className="font-dish text-xl font-bold text-dark">Total a pagar</h3>
                   <h3 className="font-dish text-xl font-bold text-primary">S/.{calculateTotal().toFixed(2)}</h3>
                 </div>
               </div>
+
+              {/* Métodos de Pago */}
+              <div className="border-t border-dashed border-gray-200 pt-6 mb-6">
+                <h3 className="font-dish text-sm font-bold text-dark mb-3">¿Con qué pagarás?</h3>
+                <div className="grid grid-cols-3 gap-2">
+                  <button
+                    type="button"
+                    onClick={() => setPaymentMethod('efectivo')}
+                    className={`py-3 px-2 rounded-2xl border text-center flex flex-col items-center gap-1.5 transition-all duration-200
+                      ${paymentMethod === 'efectivo'
+                        ? 'border-primary bg-primary/5 text-primary font-bold shadow-sm'
+                        : 'border-gray-200 text-gray-500 hover:border-primary/20'
+                      }`}
+                  >
+                    <span className="text-xl">💵</span>
+                    <span className="text-[11px]">Efectivo</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setPaymentMethod('yape')}
+                    className={`py-3 px-2 rounded-2xl border text-center flex flex-col items-center gap-1.5 transition-all duration-200
+                      ${paymentMethod === 'yape'
+                        ? 'border-primary bg-primary/5 text-primary font-bold shadow-sm'
+                        : 'border-gray-200 text-gray-500 hover:border-primary/20'
+                      }`}
+                  >
+                    <span className="text-xl">📱</span>
+                    <span className="text-[11px]">Yape</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setPaymentMethod('tarjeta')}
+                    className={`py-3 px-2 rounded-2xl border text-center flex flex-col items-center gap-1.5 transition-all duration-200
+                      ${paymentMethod === 'tarjeta'
+                        ? 'border-primary bg-primary/5 text-primary font-bold shadow-sm'
+                        : 'border-gray-200 text-gray-500 hover:border-primary/20'
+                      }`}
+                  >
+                    <span className="text-xl">💳</span>
+                    <span className="text-[11px]">Tarjeta</span>
+                  </button>
+                </div>
+
+                <AnimatePresence>
+                  {paymentMethod === 'yape' && (
+                    <motion.div
+                      initial={{ opacity: 0, height: 0 }}
+                      animate={{ opacity: 1, height: 'auto' }}
+                      exit={{ opacity: 0, height: 0 }}
+                      className="mt-4 bg-purple-50 border border-purple-100 rounded-2xl p-4 flex flex-col items-center gap-2 overflow-hidden"
+                    >
+                      <div className="text-center">
+                        <p className="text-[10px] font-bold text-purple-400 tracking-wider">YAPEAR AL NÚMERO</p>
+                        <p className="text-lg font-extrabold text-purple-700">992 446 007</p>
+                        <p className="text-[10px] text-purple-500 font-medium">Titular: El Pelícano</p>
+                      </div>
+                      <button
+                        type="button"
+                        onClick={copyToClipboard}
+                        className="w-full bg-purple-600 hover:bg-purple-700 text-white py-2 rounded-xl text-xs font-bold transition-colors flex items-center justify-center gap-1"
+                      >
+                        {copied ? '¡Copiado!' : 'Copiar número'}
+                      </button>
+                    </motion.div>
+                  )}
+                </AnimatePresence>
+              </div>
+
               <button
                 onClick={sendToWhatsApp}
                 className="w-full bg-[#25D366] text-white py-4 rounded-2xl flex items-center justify-center gap-3 shadow-xl shadow-green-100 hover:scale-[1.02] transition-transform font-bold"
