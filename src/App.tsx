@@ -391,10 +391,19 @@ export default function App() {
                   whileHover={{ y: -4 }}
                   className="bg-white rounded-[2rem] overflow-hidden flex flex-col shadow-sm border border-gray-100 hover:border-primary/30 hover:shadow-md transition-all duration-200"
                 >
-                  <div className="bg-primary/5 aspect-square flex items-center justify-center relative overflow-hidden p-4 border-b border-gray-100">
-                    <span className="font-dish font-bold text-[11px] text-primary uppercase tracking-wider text-center">
-                      aca va a imagen
-                    </span>
+                  <div className="bg-primary/5 aspect-square flex items-center justify-center relative overflow-hidden border-b border-gray-100">
+                    {dish.imagen ? (
+                      <img 
+                        src={dish.imagen} 
+                        alt={dish.nombre} 
+                        className="w-full h-full object-cover cursor-pointer"
+                        onClick={() => setSelectedImage(dish.imagen)}
+                      />
+                    ) : (
+                      <span className="font-dish font-bold text-[11px] text-primary uppercase tracking-wider text-center p-4">
+                        aca va a imagen
+                      </span>
+                    )}
                   </div>
                   
                   <div className="p-4 flex flex-col flex-1">
