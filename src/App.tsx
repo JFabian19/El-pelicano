@@ -1,5 +1,5 @@
 import React, { useState, useMemo, useEffect } from 'react';
-import { ShoppingBag, Plus, Minus, ChevronRight, X, Trash2, Utensils, Facebook, MapPin, Loader2, Gift, Star } from 'lucide-react';
+import { ShoppingBag, Plus, Minus, ChevronRight, X, Trash2, Utensils, Facebook, MapPin, Loader2, Gift, Star, Clock } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { fetchSheetData, submitSheetData, SheetDish, SheetCategory, SHEET_ID } from './services/googleSheets';
 import { DEFAULT_MENU_DATA } from './data/menuData';
@@ -10,7 +10,7 @@ import { DEFAULT_MENU_DATA } from './data/menuData';
 const RESTAURANTE_NAME = "El Pelícano";
 const RESTAURANTE_SLOGAN = "Restaurante Cevichería - Churrasquería";
 const WHATSAPP_NUMBER = "51992446007"; // Reemplaza con tu número de WhatsApp con código de país (ej: 51 para Perú)
-const FACEBOOK_URL = "";
+const FACEBOOK_URL = "https://www.facebook.com/share/1F4JryTK6B/";
 const MAPS_URL = "https://www.google.com/maps/search/?api=1&query=El+Pelicano+Huacho";
 const LOGO_FOOTER_PATH = "/logo.png"; // Reemplaza con la ruta de tu logo en public/ (ej: /logo.png)
 const BANNER_PATH = "/banner.jpg"; // Reemplaza con la ruta de tu banner en public/ (ej: /banner.png)
@@ -348,9 +348,60 @@ export default function App() {
         </motion.button>
       </div>
 
-      <div className="px-5 pt-4 pb-3">
+      <div className="px-5 pt-4 pb-1">
         <div className="relative w-full rounded-3xl overflow-hidden shadow-xl aspect-[2.3/1] bg-gradient-to-br from-primary/5 to-secondary/10 flex flex-col items-center justify-center text-center border border-gray-100/50">
           <img src="/banner.jpg" alt={RESTAURANTE_NAME} className="w-full h-full object-cover" />
+        </div>
+      </div>
+
+      {/* Info Card: Horario, Dirección y Facebook */}
+      <div className="px-5 py-2">
+        <div className="bg-amber-50/50 border border-amber-100/60 rounded-3xl p-4 flex flex-col gap-3 text-xs text-dark shadow-sm">
+          <div className="flex items-start gap-3">
+            <div className="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center text-primary shrink-0">
+              <MapPin size={16} />
+            </div>
+            <div className="text-left flex flex-col justify-center">
+              <span className="font-semibold text-gray-500 text-[10px] uppercase tracking-wider">Dirección</span>
+              <a 
+                href={MAPS_URL} 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="hover:underline font-bold text-dark text-xs mt-0.5"
+              >
+                Colon 480, Huacho 15136
+              </a>
+            </div>
+          </div>
+
+          <div className="flex items-start gap-3">
+            <div className="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center text-primary shrink-0">
+              <Clock size={16} />
+            </div>
+            <div className="text-left flex flex-col justify-center">
+              <span className="font-semibold text-gray-500 text-[10px] uppercase tracking-wider">Horario de Atención</span>
+              <p className="font-bold text-dark text-xs mt-0.5">Lunes a Domingo: 10:45 a.m. - 11:45 p.m.</p>
+            </div>
+          </div>
+
+          {FACEBOOK_URL && (
+            <div className="flex items-start gap-3">
+              <div className="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center text-primary shrink-0">
+                <Facebook size={16} />
+              </div>
+              <div className="text-left flex flex-col justify-center">
+                <span className="font-semibold text-gray-500 text-[10px] uppercase tracking-wider">Redes Sociales</span>
+                <a 
+                  href={FACEBOOK_URL} 
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  className="hover:underline font-bold text-primary text-xs mt-0.5"
+                >
+                  Facebook Oficial
+                </a>
+              </div>
+            </div>
+          )}
         </div>
       </div>
 
