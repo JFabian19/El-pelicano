@@ -10,14 +10,14 @@
   --font-slogan: "Inter", sans-serif;  /* Tipografía para Eslogans/Marquee */
   
   /* CAMBIA AQUÍ LOS COLORES DEL MENÚ (Usa formato HEX) */
-  --color-primary: #D97706;      /* Color principal de la marca (Dorado/Oro Oscuro) */
-  --color-secondary: #DC2626;    /* Color de acento/secundario (Rojo Intenso) */
+  --color-primary: #DC2626;      /* Color principal de la marca (Rojo) */
+  --color-secondary: #EAB308;    /* Color de acento/secundario (Amarillo) */
   --color-dark: #171717;         /* Color de texto oscuro principal (Gris Asfalto Profundo) */
-  --color-light: #FAFAFA;        /* Color de fondo del body (Blanco Crema) */
+  --color-light: #FFFDF9;        /* Color de fondo del body (Blanco Crema Cálido) */
   
-  --shadow-glass: 0 8px 32px 0 rgba(217, 119, 6, 0.08);
+  --shadow-glass: 0 8px 32px 0 rgba(220, 38, 38, 0.08);
   --glass-bg: rgba(255, 255, 255, 0.95);
-  --glass-border: rgba(217, 119, 6, 0.1);
+  --glass-border: rgba(220, 38, 38, 0.1);
 }
 
 body {

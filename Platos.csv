@@ -1,0 +1,76 @@
+categoría,nombre del plato,descripción,precio,URL de imagen
+Entradas,Leche de tigre,Concentrado de nuestro ceviche más crema de la casa con Trozos de pescados y mariscos.,S/20.00,/leche-de-tigre.jpg
+Entradas,Leche pelicano,Nuestro concentrado de leche de tigre acompañado de pota crocante.,S/24.00,/leche-pelicano.png
+Entradas,Causa acevichada,Causa tradicional relleno de langostinos acompañado de nuestro clásico ceviche.,S/33.00,/causa-acevichada.png
+Entradas,Causa de langostino,"Causa tradicional, palta y langostinos se juntan para dar lugar a un plato bandera en salsa Golf.",S/35.00,/causa-de-langostino.png
+Entradas,Causa con pulpo anticuchero,"Causa tradicional, palta, relleno de tartar, acompañado de tentáculos de pulpo a la parrilla bañado en salsa de olivo.",S/42.00,/causa-con-pulpo-anticuchero.jpg
+Entradas,Langostinos al panko con salsa de tamarindo,Crocantes langostinos acompañado de una deliciosa salsa de tamarindo.,S/30.00,/langostinos-al-panko.jpg
+Entradas,Choritos a la chalaca 9,9 bocados perfectos para empezar tu día.,S/24.00,/choritos-a-la-chalaca-9.jpg
+Entradas,Choritos a la chalaca 12,12 bocados perfectos para empezar tu día.,S/30.00,/choritos-a-la-chalaca-12.jpg
+Ceviches,Ceviche de pescado,Nuestra pesca del día con naranja agria y arnaucho acompañado de yuca, camote glaseado y choclo.,S/38.00,/ceviche-de-pescado.png
+Ceviches,Ceviche mixto,Nuestra pesca del día y una variedad de mariscos de nuestro puerto.,S/42.00,/ceviche-mixto.jpg
+Ceviches,Ceviche de marisco,"Pulpo, mauto, barquillo, chanque, langostinos se juntan para una explosión de sabor en la boca.",S/42.00,/ceviche-de-marisco.png
+Ceviches,Ceviche de pulpo,"Naranja agria, cebolla roja, culantro, arnaucho, servido con camote, Yuca y choclo.",S/46.00,/ceviche-de-pulpo.png
+Ceviches,Ceviche de chanque,Molusco bandera de nuestra zona, naranja agria y arnaucho dan lugar a un plato espectacular.,S/48.00,/ceviche-de-chanque.jpg
+Ceviches,Tiradito tradicional,"Láminas de pescado bañado en salsa de ají amarillo, acompañado de camote glaseado y choclo.",S/36.00,/tiradito-tradicional.jpg
+Ceviches,Tiradito nikei,"Láminas de pescado bañado en salsa oriental (salsa de soya, ostión, ajonjolí y jengibre).",S/38.00,/tiradito-nikei.png
+Ceviches,Pulpo al olivo,Láminas de pulpo bañada en una untuosa crema de olivo.,S/42.00,/pulpo-al-olivo.jpg
+Chicharrón,Chicharrón de pescado,"Crujientes Trozos de pescado, acompañado con trozos fritos y zarza criolla.",S/38.00,/chicharron-de-pescado.jpg
+Chicharrón,Chicharrón mixto,"Crujientes mixturas de pescado y mariscos, acompañado con yucas fritas y zarza criolla.",S/42.00,/chicharron-mixto.jpg
+Chicharrón,Chicharrón de mariscos,"Mezcla de mariscos crocantes, o acompaña con zarza criolla.",S/42.00,/chicharron-de-mariscos.jpg
+Chicharrón,Chicharrón de calamar,Crujientes aros de calamar acompañados con yucas fritas y zarza criolla.,S/46.00,/chicharron-de-calamar.jpg
+Chicharrón,Chicharrón de pulpo,"Crocantes láminas de pulpo, con yuca frita zarza criolla y yuyo frito.",S/45.00,/chicharron-de-pulpo.jpg
+Chicharrón,Chicharrón de pota,"Tiras de pota crocante, salsa criolla y yucas fritas.",S/28.00,/chicharron-de-pota.jpg
+Chicharrón,Jalea mixta,"Crujiente combinación de mariscos y pescados frescos, fritos al punto y servidos con yuca dorada, zarza criolla, chifles y un gran filete frito.",S/42.00,/jalea-mixta.jpg
+Chicharrón,Jalea norteña,"Crujiente combinación de mariscos y pescados frescos, fritos al punto y servidos con yuca dorada, zarza criolla, chifles y un gran filete frito.",S/45.00,/jalea-nortena.jpg
+Chicharrón,Pulpo a la parrilla,"Tiernos tentáculos de pulpo, suavemente cocidos y dorados al Grill. Acompañado de papas doradas y ají carretillero, con un toque de chimichurri parrillero.",S/48.00,/pulpo-a-la-parrilla.jpg
+Combinados,Ronda marina,"Selección especial de los mejores Sabores del mar en un solo plato. Incluye ceviche mixto, chicharrón mixto, tiradito en salsa de ají amarillo, arroz con mariscos y causa langostinos.",S/58.00,/ronda-marina.jpg
+Combinados,Trío marino,"Delicioso encuentro de sabores del mar, ceviche fresco de pescado, chicharrón crocante y un cremoso arroz con Mariscos al Wok.",S/48.00,/trio-marino.png
+Combinados,Combinado de pescado,"Crujientes Trozos de pescado, acompañado de un ceviche de pescado clásico.",S/40.00,/combinado-de-pescado.jpg
+Combinados,Combinado mixto,"Irresistible combinación de chicharrón de pescado y mariscos, acompañados de ceviche mixto. Crocantes y frescura en un solo plato.",S/42.00,/combinado-mixto.jpg
+Combinados,Arroz c/mariscos + ceviche,"Un clásico festín Marino: arroz con mariscos salteados al wok, acompañado de un ceviche fresco de pescado.",S/45.00,/arroz-mariscos-ceviche.jpg
+Combinados,Arroz c/mariscos + chicharrón,"Un delicioso arroz y Mariscos al Wok, acompañado de chicharrón de pescado crujiente por fuera y suave por dentro.",S/45.00,/arroz-mariscos-chicharron.jpg
+Combinados,Chaufa de pescado + ceviche de pescado,"Sabor que conquista: chaufa de pescado el Wok con toque Oriental, acompañado de un ceviche clásico de pescado.",S/44.00,/chaufa-pescado-ceviche.jpg
+Combinados,Chaufa de marisco + ceviche mixto,"Un festín Marino: chaufa de mariscos al wok, acompañado de un ceviche mixto fresco.",S/45.00,/chaufa-mariscos-ceviche.jpg
+Arroces,Arroz con mariscos,"Clásico plato Marino preparado al wok, mezclado con mariscos frescos. Aroma y sabor a mar en cada bocado.",S/38.00,/arroz-con-mariscos.jpg
+Arroces,Arroz con langostinos,"Exquisito arroz salteado al Wok, preparado con jugosos langostinos. Cremoso plato Marino lleno de sabor y tradición.",S/39.00,/arroz-con-langostinos.png
+Arroces,Chaufa de pescado,"Clásico chaufa peruano con Trozos de pescado fresco, salteado al Wok con arroz, verduras y el inconfundible toque oriental.",S/36.00,/chaufa-de-pescado.png
+Arroces,Chaufa de mariscos,Arroz salteado al Wok con mariscos frescos y el inconfundible toque oriental.,S/38.00,/chaufa-de-mariscos.jpg
+Arroces,Chaufa de langostinos,Delicioso arroz salteado al Wok con jugoso langostinos y el toque Oriental que realza su sabor.,S/38.00,/chaufa-de-langostinos.png
+Arroces,Arroz norteño,"Sabroso arroz al estilo norteño, preparado con culantro fresco y aromático, acompañado de una selección de mariscos salteados que realzan su sabor.",S/38.00,/arroz-norteno.jpg
+Arroces,Picante mariscos,"Cremosa salsa de mariscos frescos, aromatizada con aji arnaucho y rocoto, acompañado de rodajas de papa sancochada y arroz blanco.",S/42.00,/picante-mariscos.png
+Sudados,Sudado de filete,Filete de pescado fresco cocinado al vapor en su jugo con cebolla y tomate y hierbas aromáticas. Un plato ligero y sabroso que resalta lo mejor de la cocina marina.,S/42.00,/sudado-de-filete.jpg
+Sudados,Sudado de pescado entero,"Pesca fresca del dia preparado al vapor con su jugo, con tomates, cebolla y hierbas aromáticas que realzan su sabor acompañado de yuca y/o arroz.",Según tamaño,/sudado-de-pescado-entero.jpg
+Sudados,Parihuela de filete,Reconfortante caldo Marino preparado con fino filetes de pescado y mariscos del puerto huachano (aromatizado con hierbas).,S/45.00,/parihuela-de-filete.png
+Sudados,Parihuela de pescado entero,"Reconfortante caldo marino preparado con pesca fresca del día, cocido lentamente en una sabrosa base de la casa, hierbas y especias realzan este majestuoso plato Marino.",Según tamaño,/parihuela-de-pescado-entero.jpg
+Sudados,Chupe de pescado,"Reconfortante sopa criolla preparada con pescado fresco, papa, huevo, verduras y un toque de leche, sazonado con hierbas, un plato casero y lleno de tradición.",S/42.00,/chupe-de-pescado.png
+Sudados,Chupe de marisco,"Reconfortante y sabroso caldo Marino preparado con una variedad de mariscos frescos, papa amarilla, huevo y un toque de leche, coronado con hierbas aromáticas.",S/45.00,/chupe-de-marisco.png
+Sudados,Chupe de langostinos,"Un reconfortante caldo Marino preparado con jugosos langostinos, papas amarillas, huevo, leche y un toque de hierbas frescas.",S/45.00,/chupe-de-langostinos.jpg
+Filetes,Filete a la plancha,Delicado filete de pescado cocinado a la plancha con un toque de mantequilla y finas hierbas. Acompañado de arroz y yuca sancochada con zarza criolla.,S/38.00,/filete-a-la-plancha.jpg
+Filetes,Filete frito,"Delicado filete de pescado fresco, sazonado y frito al punto dorado y crocante, acompañado de arroz, yucas fritas y zarza criolla.",S/37.00,/filete-frito.jpg
+Filetes,Filete en salsa de marisco,"Jugoso filete de pescado bañado en una cremosa salsa de mariscos frescos, acompañado de yuca sancochada y arroz. Un plato elegante y lleno de sabor Marino.",S/45.00,/filete-salsa-marisco.jpg
+Filetes,Filete en salsa de langostino,"Suave filete de pescado bañado en una deliciosa salsa cremosa de langostinos, acompañado de guarniciones que realzan su sabor.",S/46.00,/filete-salsa-langostino.png
+Filetes,Filete a lo macho,Filete de pescado frito bañado en una sabrosa salsa de mariscos al arnaucho con el toque criollo que resalta los Sabores del mar.,S/48.00,/filete-a-lo-macho.png
+Filetes,Filete en salsa oriental,Jugoso filete de pescado bañado en una sabrosa salsa Oriental salteado con verduras frescas y aromas orientales.,S/46.00,/filete-salsa-oriental.jpg
+Tacu Tacu,Tacu tacu c/filete frito a la plancha,"Tradicional tacu tacu de frijoles y arroz, dorado al punto acompañado de un jugoso filete a la plancha o frito con zarza criolla.",S/40.00,/tacu-tacu-filete.png
+Tacu Tacu,Tacu tacu c/lomo,"Clásico tacu tacu de frijoles y arroz, dorado al punto perfecto, acompañado de jugosos Trozos de lomo salteados al Wok con cebolla, tomate y un toque de salsa oriental.",S/42.00,/tacu-tacu-lomo.png
+Tacu Tacu,Tacu tacu c/churrasco,Tradicional tacu tacu de arroz y frijoles dorado al punto acompañado de un jugoso churrasco al grill.,S/42.00,/tacu-tacu-churrasco.png
+Tacu Tacu,Tacu tacu c/ceviche de pato,Tradicional tacu tacu criollo dorado por fuera y suave por dentro acompañado de un ceviche de pato marinado en insumos de nuestra campiña huachana.,S/45.00,/tacu-tacu-ceviche-pato.jpg
+Tacu Tacu,Tacu tacu c/seco de ternera,Tradicional clásico tacu tacu de arroz frijoles dorado al punto perfecto acompañado de un jugoso Seco de ternera cocinado a fuego lento.,S/45.00,/tacu-tacu-seco-ternera.jpg
+Tacu Tacu,Tacu tacu en salsa de marisco,"Tradicional tacu tacu de arroz y frijoles, dorado al punto perfecto, acompañado de una exquisita salsa de mariscos frescos.",S/46.00,/tacu-tacu-salsa-marisco.jpg
+Tacu Tacu,Tacu tacu en salsa de langostinos,"Clásico tacu tacu de arroz y frijoles dorado al punto perfecto, acompañado de una jugosa y cremosa salsa de langostinos.",S/46.00,/tacu-tacu-salsa-langostinos.png
+Criollos,Ronda criolla (de lunes a viernes),Un festín de la gastronomía peruana en un solo plato guiso de pato pato a la naranja arroz verde con huancaina seco con Frijol y causa.,S/60.00,/ronda-criolla.jpg
+Criollos,Chicharrón de pato,"Plato bandera de la casa. Tiernos trozos de pato marinados en salsa de ajies campesinos y naranja agria, llevados a fritura profunda, acompañado de yuca fritas salsa de ají amarillo y arnaucho.",S/48.00,/chicharron-pato.jpg
+Criollos,Ceviche de pato,Exquisito plato huachano preparado con pato (Corral) macerado en naranja agria y aji arnaucho acompañado de yucas sancochadas y arroz.,S/39.00,/ceviche-pato.jpg
+Criollos,Arroz con Pato,"Tradicional arroz norteño preparado con culantro criollo de la zona, ajies y especias que le dan su sabor intenso, coronado con una zarza criolla.",S/38.00,/arroz-pato.png
+Criollos,Pato a la naranja,Exquisito pato guisado lentamente en una deliciosa salsa de naranja dulce. Servido con arroz y Yuca de guarnición.,S/37.00,/pato-naranja.jpg
+Criollos,Combinado de pato,"Sabrosa combinación de arroz verde Norteño con jugoso y tierno ceviche de pato, acompañado de yuca sancochadas. Sabor y tradición en un solo plato.",S/42.00,/combinado-pato.png
+Criollos,Seco de ternera c/frejoles,"Tradicional guiso Norteño de ternera cocinado lentamente con chicha de jora, culantro y zapallo loche, logrando una textura suave y un sabor intenso. Acompañado de frijoles cremosos, yuca y arroz blanco.",S/40.00,/seco-ternera-frejoles.jpg
+Criollos,Cuy frito,Tradicional cuy dorado y crocante sazonada con hierbas y especias típicas andinas. Acompañada de papas doradas, arroz y zarza criolla.,S/38.00,/cuy-frito.png
+Criollos,Picante de cuy,"Tradicional plato andino preparado con tierno cuy dorado bañado en una sabrosa salsa a base de ajies peruanos y mani tostado. Acompañado de papas doradas y arroz blanco.",S/40.00,/picante-de-cuy.jpg
+Criollos,Costillar dorado,"Suave y jugoso costillar de ternera, sazonado con especias al estilo de la casa y dorado lentamente hasta alcanzar una textura tierna. Acompañado de yucas doradas arroz y zarza de hierbabuena.",S/38.00,/costillar-dorado.png
+Criollos,Tallarines a la huancaína con lomo saltado,Tallarines a la huancaína con lomo saltado.,S/40.00,/tallarines-huancaina-lomo.jpg
+Criollos,Tallarines verdes con churrasco,Tallarines verdes con churrasco.,S/42.00,/tallarines-verdes-churrasco.jpg
+Criollos,Tallarines verdes con filete de pechuga a la plancha,Tallarines verdes con filete de pechuga a la plancha.,S/40.00,/tallarines-verdes-pechuga.jpg
+Criollos,Tallarines verdes con filete de pescado,Tallarines verdes con filete de pescado.,S/42.00,/tallarines-verdes-pescado.jpg
+Criollos,Tallarines en salsa de langostinos ahumados,Tallarines en salsa de langostinos ahumados.,S/44.00,/tallarines-salsa-langostinos.jpg

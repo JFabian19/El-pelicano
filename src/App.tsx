@@ -8,7 +8,7 @@ import { DEFAULT_MENU_DATA } from './data/menuData';
 // 📋 CONFIGURACIÓN DE LA PLANTILLA DEL MENÚ
 // ==========================================
 const RESTAURANTE_NAME = "El Pelícano";
-const RESTAURANTE_SLOGAN = "Restaurante Cevichería - Churrasquería";
+const RESTAURANTE_SLOGAN = "Gastronomía con historia";
 const WHATSAPP_NUMBER = "51992446007"; // Reemplaza con tu número de WhatsApp con código de país (ej: 51 para Perú)
 const FACEBOOK_URL = "https://www.facebook.com/share/1F4JryTK6B/";
 const MAPS_URL = "https://www.google.com/maps/search/?api=1&query=El+Pelicano+Huacho";
@@ -311,7 +311,7 @@ export default function App() {
           <motion.div
             onClick={() => cartCount > 0 && setShowSummary(true)}
             whileTap={{ scale: 0.95 }}
-            className="w-11 h-11 bg-primary/10 rounded-full flex items-center justify-center relative cursor-pointer"
+            className="w-11 h-11 bg-gradient-to-br from-primary/10 to-secondary/15 rounded-full flex items-center justify-center relative cursor-pointer border border-primary/10"
           >
             <ShoppingBag size={22} className="text-primary" />
             {cartCount > 0 && (
@@ -352,6 +352,11 @@ export default function App() {
         <div className="relative w-full rounded-3xl overflow-hidden shadow-xl aspect-[2.3/1] bg-gradient-to-br from-primary/5 to-secondary/10 flex flex-col items-center justify-center text-center border border-gray-100/50">
           <img src="/banner.jpg" alt={RESTAURANTE_NAME} className="w-full h-full object-cover" />
         </div>
+      </div>
+
+      <div className="px-5 py-3 text-center">
+        <h1 className="font-title text-3xl font-extrabold text-primary">{RESTAURANTE_NAME}</h1>
+        <p className="font-slogan text-xs text-gray-500 tracking-widest uppercase font-semibold mt-1">{RESTAURANTE_SLOGAN}</p>
       </div>
 
       {/* Info Card: Horario, Dirección y Facebook */}
@@ -474,9 +479,9 @@ export default function App() {
                       <motion.button
                         whileTap={{ scale: 0.8 }}
                         onClick={() => addToCart(dish)}
-                        className="w-8 h-8 bg-primary/10 rounded-full flex items-center justify-center text-primary transition-colors duration-200 shrink-0"
+                        className="w-8 h-8 bg-gradient-to-br from-primary to-secondary text-white rounded-full flex items-center justify-center transition-colors duration-200 shrink-0 shadow-sm"
                       >
-                        <Plus size={16} strokeWidth={3} />
+                        <Plus size={16} strokeWidth={3} className="text-white" />
                       </motion.button>
                     </div>
                   </div>
@@ -486,13 +491,13 @@ export default function App() {
           </section>
         ))}
 
-        <section className="mt-8 mb-4 border border-gray-100 bg-gray-50 rounded-3xl p-5 text-center shadow-sm">
+        <section className="mt-8 mb-4 border border-red-100 bg-gradient-to-br from-amber-50/70 to-red-50/40 rounded-3xl p-5 text-center shadow-sm">
           <h3 className="font-title text-primary text-[22px] leading-tight mb-2">¿Cómo estuvo todo?</h3>
           <p className="text-[11px] text-gray-500 mb-4 px-4">Ayúdanos a mejorar calificando tu experiencia con nosotros</p>
           <motion.button 
             whileTap={{ scale: 0.95 }}
             onClick={() => setShowReviewForm(true)}
-            className="bg-primary text-white px-6 py-3 rounded-2xl font-bold text-sm shadow-md shadow-primary/20 flex items-center justify-center gap-2 mx-auto w-full"
+            className="bg-gradient-to-r from-primary to-secondary text-white px-6 py-3 rounded-2xl font-bold text-sm shadow-md shadow-primary/20 flex items-center justify-center gap-2 mx-auto w-full"
           >
             <Star size={18} className="fill-white" />
             Reseña nuestra comida
@@ -540,7 +545,7 @@ export default function App() {
               </div>
               <button
                 onClick={() => setShowSummary(true)}
-                className="bg-primary text-white px-6 py-3 rounded-2xl flex items-center gap-2 shadow-lg shadow-primary/30 font-bold text-sm"
+                className="bg-gradient-to-r from-primary to-secondary text-white px-6 py-3 rounded-2xl flex items-center gap-2 shadow-lg shadow-primary/30 font-bold text-sm"
               >
                 Ver Pedido
                 <ChevronRight size={18} />

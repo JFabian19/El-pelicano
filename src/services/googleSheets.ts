@@ -1,7 +1,6 @@
 import Papa from 'papaparse';
 
-// Coloca aquí tu ID de Google Sheets (lo encuentras en la URL de tu hoja de cálculo)
-export const SHEET_ID = '';
+export const SHEET_ID = '1xQw7VkEv9I2FO1s-LtoSNXN4nAOtUVqnT8VPR4fB-sU';
 
 export interface SheetDish {
   categoría: string;
@@ -37,8 +36,7 @@ export const fetchSheetData = async <T>(sheetName: string): Promise<T[]> => {
 };
 
 // Configura aquí la URL de tu Google Apps Script Web App para poder enviar datos
-// Instrucciones: Crea un Apps Script, pega el código que te di, impleméntalo como Aplicación Web y pega la URL de ejecución aquí.
-export const WEB_APP_URL = '';
+export const WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbyCU-qLFsiJTAO0Qk9XAHNhwxULR2p_sj2fR_M7YX0OhiGFdSJ7DPKQZ_kM74hYV4Gf/exec';
 
 export const submitSheetData = async (sheetName: string, data: any): Promise<boolean> => {
   if (!WEB_APP_URL) {
@@ -51,7 +49,7 @@ export const submitSheetData = async (sheetName: string, data: any): Promise<boo
       method: 'POST',
       mode: 'no-cors', // Importante para evitar problemas de CORS con Apps Script
       headers: {
-        'Content-Type': 'application/json',
+        'Content-Type': 'text/plain', // Usamos text/plain para evitar el preflight OPTIONS de CORS
       },
       body: JSON.stringify({
         sheetName,
