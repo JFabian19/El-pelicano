@@ -9,7 +9,7 @@ import { DEFAULT_MENU_DATA } from './data/menuData';
 // ==========================================
 const RESTAURANTE_NAME = "El Pelícano";
 const RESTAURANTE_SLOGAN = "Gastronomía con historia";
-const WHATSAPP_NUMBER = "51992446007"; // Reemplaza con tu número de WhatsApp con código de país (ej: 51 para Perú)
+const WHATSAPP_NUMBER = "51965236290"; // Reemplaza con tu número de WhatsApp con código de país (ej: 51 para Perú)
 const FACEBOOK_URL = "https://www.facebook.com/share/1F4JryTK6B/";
 const MAPS_URL = "https://www.google.com/maps/search/?api=1&query=El+Pelicano+Huacho";
 const LOGO_FOOTER_PATH = "/logo.png"; // Reemplaza con la ruta de tu logo en public/ (ej: /logo.png)
@@ -48,7 +48,7 @@ export default function App() {
   const [showSummary, setShowSummary] = useState(false);
   const [activeCategory, setActiveCategory] = useState<string | null>(null);
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
-  const [paymentMethod, setPaymentMethod] = useState<'efectivo' | 'yape' | 'tarjeta' | null>(null);
+  const [paymentMethod, setPaymentMethod] = useState<'efectivo' | 'yape' | 'plin' | 'tarjeta' | null>(null);
   const [copied, setCopied] = useState(false);
 
   // States for Birthday Form
@@ -166,15 +166,15 @@ export default function App() {
     }, 0);
   };
 
-  const copyToClipboard = () => {
+  const copyToClipboard = (text: string) => {
     if (navigator.clipboard) {
-      navigator.clipboard.writeText("992446007").then(() => {
+      navigator.clipboard.writeText(text).then(() => {
         setCopied(true);
         setTimeout(() => setCopied(false), 2000);
       });
     } else {
       const textArea = document.createElement("textarea");
-      textArea.value = "992446007";
+      textArea.value = text;
       document.body.appendChild(textArea);
       textArea.select();
       try {
@@ -203,6 +203,7 @@ export default function App() {
     const paymentLabels = {
       efectivo: "💵 Efectivo",
       yape: "📱 Yape",
+      plin: "🌀 Plin",
       tarjeta: "💳 Tarjeta"
     };
     message += `*Método de Pago:* ${paymentLabels[paymentMethod]}`;
@@ -616,19 +617,7 @@ export default function App() {
               {/* Métodos de Pago */}
               <div className="border-t border-dashed border-gray-200 pt-6 mb-6">
                 <h3 className="font-dish text-sm font-bold text-dark mb-3">¿Con qué pagarás?</h3>
-                <div className="grid grid-cols-3 gap-2">
-                  <button
-                    type="button"
-                    onClick={() => setPaymentMethod('efectivo')}
-                    className={`py-3 px-2 rounded-2xl border text-center flex flex-col items-center gap-1.5 transition-all duration-200
-                      ${paymentMethod === 'efectivo'
-                        ? 'border-primary bg-primary/5 text-primary font-bold shadow-sm'
-                        : 'border-gray-200 text-gray-500 hover:border-primary/20'
-                      }`}
-                  >
-                    <span className="text-xl">💵</span>
-                    <span className="text-[11px]">Efectivo</span>
-                  </button>
+                <div className="grid grid-cols-2 gap-2">
                   <button
                     type="button"
                     onClick={() => setPaymentMethod('yape')}
@@ -640,6 +629,30 @@ export default function App() {
                   >
                     <span className="text-xl">📱</span>
                     <span className="text-[11px]">Yape</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setPaymentMethod('plin')}
+                    className={`py-3 px-2 rounded-2xl border text-center flex flex-col items-center gap-1.5 transition-all duration-200
+                      ${paymentMethod === 'plin'
+                        ? 'border-primary bg-primary/5 text-primary font-bold shadow-sm'
+                        : 'border-gray-200 text-gray-500 hover:border-primary/20'
+                      }`}
+                  >
+                    <span className="text-xl">🌀</span>
+                    <span className="text-[11px]">Plin</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setPaymentMethod('efectivo')}
+                    className={`py-3 px-2 rounded-2xl border text-center flex flex-col items-center gap-1.5 transition-all duration-200
+                      ${paymentMethod === 'efectivo'
+                        ? 'border-primary bg-primary/5 text-primary font-bold shadow-sm'
+                        : 'border-gray-200 text-gray-500 hover:border-primary/20'
+                      }`}
+                  >
+                    <span className="text-xl">💵</span>
+                    <span className="text-[11px]">Efectivo</span>
                   </button>
                   <button
                     type="button"
@@ -665,13 +678,35 @@ export default function App() {
                     >
                       <div className="text-center">
                         <p className="text-[10px] font-bold text-purple-400 tracking-wider">YAPEAR AL NÚMERO</p>
-                        <p className="text-lg font-extrabold text-purple-700">992 446 007</p>
+                        <p className="text-lg font-extrabold text-purple-700">992 446 0077</p>
                         <p className="text-[10px] text-purple-500 font-medium">Titular: El Pelícano</p>
                       </div>
                       <button
                         type="button"
-                        onClick={copyToClipboard}
+                        onClick={() => copyToClipboard('9924460077')}
                         className="w-full bg-purple-600 hover:bg-purple-700 text-white py-2 rounded-xl text-xs font-bold transition-colors flex items-center justify-center gap-1"
+                      >
+                        {copied ? '¡Copiado!' : 'Copiar número'}
+                      </button>
+                    </motion.div>
+                  )}
+
+                  {paymentMethod === 'plin' && (
+                    <motion.div
+                      initial={{ opacity: 0, height: 0 }}
+                      animate={{ opacity: 1, height: 'auto' }}
+                      exit={{ opacity: 0, height: 0 }}
+                      className="mt-4 bg-teal-50 border border-teal-100 rounded-2xl p-4 flex flex-col items-center gap-2 overflow-hidden"
+                    >
+                      <div className="text-center">
+                        <p className="text-[10px] font-bold text-teal-500 tracking-wider">TRANSFERIR POR PLIN AL NÚMERO</p>
+                        <p className="text-lg font-extrabold text-teal-700">960 119 097</p>
+                        <p className="text-[10px] text-teal-600 font-medium">Titular: El Pelícano</p>
+                      </div>
+                      <button
+                        type="button"
+                        onClick={() => copyToClipboard('960119097')}
+                        className="w-full bg-teal-600 hover:bg-teal-700 text-white py-2 rounded-xl text-xs font-bold transition-colors flex items-center justify-center gap-1"
                       >
                         {copied ? '¡Copiado!' : 'Copiar número'}
                       </button>
