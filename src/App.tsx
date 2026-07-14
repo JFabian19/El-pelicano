@@ -479,7 +479,7 @@ export default function App() {
                       <motion.button
                         whileTap={{ scale: 0.8 }}
                         onClick={() => addToCart(dish)}
-                        className="w-8 h-8 bg-gradient-to-br from-primary to-secondary text-white rounded-full flex items-center justify-center transition-colors duration-200 shrink-0 shadow-sm"
+                        className="w-8 h-8 bg-secondary text-white rounded-full flex items-center justify-center transition-colors duration-200 shrink-0 shadow-sm"
                       >
                         <Plus size={16} strokeWidth={3} className="text-white" />
                       </motion.button>
