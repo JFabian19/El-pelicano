@@ -36,7 +36,7 @@ export const fetchSheetData = async <T>(sheetName: string): Promise<T[]> => {
 };
 
 // Configura aquí la URL de tu Google Apps Script Web App para poder enviar datos
-export const WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbyCU-qLFsiJTAO0Qk9XAHNhwxULR2p_sj2fR_M7YX0OhiGFdSJ7DPKQZ_kM74hYV4Gf/exec';
+export const WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbxqAt3_d341XB1o-3XZumyVCeRn-dfGOlGwnLGpilsq7FvymyuuyGO_55eJYflWZVsQ/exec';
 
 export const submitSheetData = async (sheetName: string, data: any): Promise<boolean> => {
   if (!WEB_APP_URL) {
