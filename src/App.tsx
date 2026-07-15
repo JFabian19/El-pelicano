@@ -51,6 +51,13 @@ export default function App() {
   const [paymentMethod, setPaymentMethod] = useState<'efectivo' | 'yape' | 'plin' | 'tarjeta' | null>(null);
   const [copied, setCopied] = useState(false);
 
+  // States for Checkout/Delivery
+  const [customerName, setCustomerName] = useState('');
+  const [customerLocation, setCustomerLocation] = useState('');
+  const [customerReference, setCustomerReference] = useState('');
+  const [gpsLocation, setGpsLocation] = useState<{ lat: number; lng: number } | null>(null);
+  const [gpsLoading, setGpsLoading] = useState(false);
+
   // States for Birthday Form
   const [showBirthdayForm, setShowBirthdayForm] = useState(false);
   const [isSubmittingBirthday, setIsSubmittingBirthday] = useState(false);
@@ -188,11 +195,43 @@ export default function App() {
     }
   };
 
+  const getGPSLocation = () => {
+    if (!navigator.geolocation) {
+      alert("La geolocalización no es compatible con tu navegador.");
+      return;
+    }
+    setGpsLoading(true);
+    navigator.geolocation.getCurrentPosition(
+      (position) => {
+        const { latitude, longitude } = position.coords;
+        const gmapsLink = `https://www.google.com/maps?q=${latitude},${longitude}`;
+        setGpsLocation({ lat: latitude, lng: longitude });
+        setCustomerLocation(gmapsLink);
+        setGpsLoading(false);
+      },
+      (error) => {
+        console.error("Error getting location", error);
+        alert("No se pudo obtener la ubicación. Por favor, asegúrate de activar el GPS y otorgar permisos de ubicación.");
+        setGpsLoading(false);
+      },
+      { enableHighAccuracy: true, timeout: 10000 }
+    );
+  };
+
   const sendToWhatsApp = () => {
+    if (!customerName.trim()) {
+      alert("Por favor, ingresa tu nombre.");
+      return;
+    }
+    if (!customerLocation.trim()) {
+      alert("Por favor, ingresa tu dirección o ubicación.");
+      return;
+    }
     if (!paymentMethod) {
       alert("Por favor, selecciona un método de pago.");
       return;
     }
+
     const total = calculateTotal();
     let message = `*Hola ${RESTAURANTE_NAME}, deseo realizar un pedido:*\n\n`;
     cart.forEach(item => {
@@ -206,7 +245,14 @@ export default function App() {
       plin: "🌀 Plin",
       tarjeta: "💳 Tarjeta"
     };
-    message += `*Método de Pago:* ${paymentLabels[paymentMethod]}`;
+    message += `*Método de Pago:* ${paymentLabels[paymentMethod]}\n\n`;
+
+    message += `*Datos de Entrega:*\n`;
+    message += `• *Nombre:* ${customerName.trim()}\n`;
+    message += `• *Ubicación/Dirección:* ${customerLocation.trim()}\n`;
+    if (customerReference.trim()) {
+      message += `• *Referencia:* ${customerReference.trim()}\n`;
+    }
     
     const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
     window.open(url, '_blank');
@@ -621,25 +667,25 @@ export default function App() {
                   <button
                     type="button"
                     onClick={() => setPaymentMethod('yape')}
-                    className={`py-3 px-2 rounded-2xl border text-center flex flex-col items-center gap-1.5 transition-all duration-200
+                    className={`py-2.5 px-2 rounded-2xl border text-center flex flex-col items-center justify-center gap-1 transition-all duration-200 h-[68px]
                       ${paymentMethod === 'yape'
                         ? 'border-primary bg-primary/5 text-primary font-bold shadow-sm'
                         : 'border-gray-200 text-gray-500 hover:border-primary/20'
                       }`}
                   >
-                    <span className="text-xl">📱</span>
+                    <img src="/yape.png" alt="Yape" className="h-7 w-auto object-contain rounded-md" />
                     <span className="text-[11px]">Yape</span>
                   </button>
                   <button
                     type="button"
                     onClick={() => setPaymentMethod('plin')}
-                    className={`py-3 px-2 rounded-2xl border text-center flex flex-col items-center gap-1.5 transition-all duration-200
+                    className={`py-2.5 px-2 rounded-2xl border text-center flex flex-col items-center justify-center gap-1 transition-all duration-200 h-[68px]
                       ${paymentMethod === 'plin'
                         ? 'border-primary bg-primary/5 text-primary font-bold shadow-sm'
                         : 'border-gray-200 text-gray-500 hover:border-primary/20'
                       }`}
                   >
-                    <span className="text-xl">🌀</span>
+                    <img src="/plin.png" alt="Plin" className="h-7 w-auto object-contain rounded-md" />
                     <span className="text-[11px]">Plin</span>
                   </button>
                   <button
@@ -713,6 +759,78 @@ export default function App() {
                     </motion.div>
                   )}
                 </AnimatePresence>
+              </div>
+
+              {/* Datos de Entrega */}
+              <div className="border-t border-dashed border-gray-200 pt-6 mb-6">
+                <h3 className="font-dish text-sm font-bold text-dark mb-3">Datos de Entrega</h3>
+                <div className="space-y-3">
+                  <div>
+                    <label className="text-[10px] font-bold text-gray-400 uppercase ml-1">Nombre</label>
+                    <input 
+                      required
+                      type="text" 
+                      value={customerName} 
+                      onChange={e => setCustomerName(e.target.value)} 
+                      className="w-full bg-gray-50 border border-gray-100 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-primary/50 transition-colors" 
+                      placeholder="Tu nombre completo" 
+                    />
+                  </div>
+                  <div>
+                    <label className="text-[10px] font-bold text-gray-400 uppercase ml-1">Dirección / Ubicación</label>
+                    <div className="relative">
+                      <input 
+                        required
+                        type="text" 
+                        value={customerLocation} 
+                        onChange={e => setCustomerLocation(e.target.value)} 
+                        className="w-full bg-gray-50 border border-gray-100 rounded-xl pl-4 pr-10 py-2.5 text-sm focus:outline-none focus:border-primary/50 transition-colors" 
+                        placeholder="Ej. Av. Larco 123 o usa GPS" 
+                      />
+                      <button
+                        type="button"
+                        onClick={getGPSLocation}
+                        disabled={gpsLoading}
+                        className="absolute right-2 top-1/2 -translate-y-1/2 text-primary hover:text-primary-dark p-1.5 rounded-lg hover:bg-primary/10 transition-colors flex items-center justify-center"
+                        title="Obtener ubicación por GPS"
+                      >
+                        {gpsLoading ? (
+                          <Loader2 size={18} className="animate-spin text-primary" />
+                        ) : (
+                          <MapPin size={18} className="text-secondary fill-secondary/20" />
+                        )}
+                      </button>
+                    </div>
+                    <button
+                      type="button"
+                      onClick={getGPSLocation}
+                      disabled={gpsLoading}
+                      className="w-full mt-2 bg-gradient-to-r from-secondary to-amber-500 hover:from-secondary/95 hover:to-amber-500/95 active:scale-[0.98] text-white py-3 px-4 rounded-xl flex items-center justify-center gap-2 font-bold text-xs shadow-sm transition-all duration-200 text-center"
+                    >
+                      {gpsLoading ? (
+                        <Loader2 size={16} className="animate-spin text-white" />
+                      ) : (
+                        <MapPin size={16} className="text-white fill-white/20 animate-pulse" />
+                      )}
+                      <span>Dar click para dar una ubicación más precisa (se usará su ubicación actual)</span>
+                    </button>
+                  </div>
+                  <div>
+                    <label className="text-[10px] font-bold text-gray-400 uppercase ml-1">Referencia (Opcional)</label>
+                    <input 
+                      type="text" 
+                      value={customerReference} 
+                      onChange={e => setCustomerReference(e.target.value)} 
+                      className="w-full bg-gray-50 border border-gray-100 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-primary/50 transition-colors" 
+                      placeholder="Ej. Frente al parque, portón azul" 
+                    />
+                  </div>
+                  {gpsLocation && (
+                    <div className="text-[11px] text-green-600 bg-green-50 px-3 py-1.5 rounded-xl flex items-center gap-1.5 border border-green-100 font-semibold">
+                      <span>📍 Ubicación GPS vinculada correctamente</span>
+                    </div>
+                  )}
+                </div>
               </div>
 
               <button
